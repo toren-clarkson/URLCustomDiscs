@@ -1,0 +1,8 @@
+.cache/
+target/
+dist/
+*.log
+cookies.txt
+**/cookies*.txt
+**/cookies*.json
+__pycache__/

@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {root,serverRoot,compile,files,artifacts,run} from './build.mjs';
+const jar=process.env.WORKSHOP_RSPM_JAR||path.join(root,'.cache/dependencies/ResourcePackManager-2.4.14.jar');
+if(!fs.existsSync(jar))throw Error('Set WORKSHOP_RSPM_JAR to the official ResourcePackManager 2.4.14 JAR.');
+const out=path.join(root,'.cache/official-check-classes');compile([path.join(root,'tests/OfficialRspmChecks.java')],out,[artifacts.plugin,jar]);
+const cp=[out,artifacts.plugin,jar,...files(path.join(serverRoot,'libraries'),'.jar'),...files(path.join(serverRoot,'versions'),'.jar')].join(path.delimiter);
+const args=path.join(root,'.cache/official-java.args');
+fs.writeFileSync(args,['-classpath',JSON.stringify(cp.replaceAll('\\','/')),'com.urlcustomdiscs.workshop.OfficialRspmChecks',JSON.stringify(path.join(root,'.cache/official-work').replaceAll('\\','/')),JSON.stringify(jar.replaceAll('\\','/')),JSON.stringify(path.join(root,'validation/official-rspm-results.json').replaceAll('\\','/'))].join('\n'));
+run(process.env.WORKSHOP_JAVA||'java',['@'+args]);

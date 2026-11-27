@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "has_echo_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:echo_shard"
+          }
+        ]
+      }
+    },
+    "has_jukebox": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:jukebox"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_echo_shard",
+      "has_jukebox"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "discworkshop:disc_burner"
+    ]
+  }
+}

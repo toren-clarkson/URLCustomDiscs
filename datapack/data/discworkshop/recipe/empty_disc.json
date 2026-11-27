@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "NGN",
+    "XXX"
+  ],
+  "key": {
+    "R": "minecraft:resin_clump",
+    "N": "minecraft:gold_nugget",
+    "G": "minecraft:gold_ingot",
+    "X": "minecraft:glass"
+  },
+  "result": {
+    "id": "minecraft:music_disc_13",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {
+        "text": "Empty Music Disc",
+        "color": "aqua",
+        "italic": false
+      },
+      "minecraft:item_model": "discworkshop:empty_disc",
+      "minecraft:custom_data": {
+        "PublicBukkitValues": {
+          "urlcustomdiscs:kind": "disc"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:lore": [
+        {
+          "text": "Choose a song at a disc burner",
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+}

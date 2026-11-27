@@ -1,0 +1,6 @@
+{
+  "resourcePackManagerVersion": "2.4.14",
+  "sha256": "77a7c636800c98d8eceb727489f38c73ed74ef3f4f9be383cd1207357b1eec15",
+  "assertions": 20,
+  "scope": "Official API fields/signatures and real merge engine; no live hosting/client test"
+}

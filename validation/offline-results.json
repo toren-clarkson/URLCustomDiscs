@@ -1,0 +1,19 @@
+{
+  "assertions": 121,
+  "results": [
+    "persistent slots, ownership, quota, cooldown, notifications: 19 assertions passed",
+    "atomic disk failure preserves current song: 3 assertions passed",
+    "persisted inactivity and offline expiration: 4 assertions passed",
+    "URL validation and public-address restriction: 23 assertions passed",
+    "audio metadata selection, bounded guest fallback, private diagnostics: 11 assertions passed",
+    "bench custody across tabs, swaps, removal and repeated close: 8 assertions passed",
+    "jukebox follow-up packet and held-use protection: 6 assertions passed",
+    "bench placement faces its placer in all cardinal directions: 5 assertions passed",
+    "real FFmpeg/ffprobe conversion: 3 assertions passed",
+    "resource assets, music manifest, sound channels, merged budget: 14 assertions passed",
+    "interrupted and committed transaction recovery: 4 assertions passed",
+    "real Paper packet records through in-memory Netty adapter: 21 assertions passed"
+  ],
+  "livePaperServer": "BLOCKED: sandbox denies loopback sockets",
+  "officialResourcePackManager": "Run tools/verify-official-rspm.mjs; see official-rspm-results.json for separate official-binary checks"
+}

@@ -1,0 +1,36 @@
+# Drop the plugin and datapack in their folders, then restart. RSPM handles hosting.
+config-version: 3
+library:
+  slots-per-player: 2
+  edit-cooldown-seconds: 600
+  expire-after-seconds: 86400
+  default-auto-update: true
+  # Additional global budgets still apply when many players own songs.
+  max-songs: 200
+  max-song-seconds: 300
+  max-song-bytes: 8388608
+  max-source-bytes: 67108864
+  max-audio-bytes: 33554432
+  max-queued-imports: 4
+  import-timeout-seconds: 240
+  retry-delay-seconds: 10
+resource-pack:
+  # RSPM free hosting allows 51,200,000 bytes for the ENTIRE merged pack.
+  max-merged-bytes: 51200000
+  # Used until an existing merged pack is available to measure other assets.
+  reserved-other-bytes: 8388608
+  publication-timeout-seconds: 180
+  client-timeout-seconds: 120
+playback:
+  radius: 64
+  simultaneous-jukeboxes: 32
+youtube:
+  # /customdisc debug on enables safe progress/tool summaries without a restart.
+  debug: false
+  # Optional owner-supplied Netscape export; no credentials required by default.
+  cookies-file: auto
+tools:
+  yt-dlp: auto
+  ffmpeg: auto
+  ffprobe: auto
+  deno: auto

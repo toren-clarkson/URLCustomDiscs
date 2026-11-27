@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {root,serverRoot,compile,files,artifacts,run} from './build.mjs';
+const out=path.join(root,'.cache/offline-classes');compile([path.join(root,'tests/OfflineChecks.java')],out,[artifacts.plugin]);
+const tools=path.join(root,'../Custom music discs/.cache/server-v11/plugins/CustomMusicDiscs/tools/windows-x64-b6.1.1');
+const ffmpeg=process.env.WORKSHOP_FFMPEG||path.join(tools,'ffmpeg.exe'),ffprobe=process.env.WORKSHOP_FFPROBE||path.join(tools,'ffprobe.exe');
+if(!fs.existsSync(ffmpeg)||!fs.existsSync(ffprobe))throw Error('Set WORKSHOP_FFMPEG and WORKSHOP_FFPROBE to local executables. No downloads occur.');
+const cp=[out,artifacts.plugin,...files(path.join(serverRoot,'libraries'),'.jar'),...files(path.join(serverRoot,'versions'),'.jar')].join(path.delimiter);
+const args=path.join(root,'.cache/offline-java.args');fs.writeFileSync(args,['-classpath',JSON.stringify(cp.replaceAll('\\','/')),'com.urlcustomdiscs.workshop.OfflineChecks',JSON.stringify(path.join(root,'.cache/offline-work').replaceAll('\\','/')),JSON.stringify(ffmpeg.replaceAll('\\','/')),JSON.stringify(ffprobe.replaceAll('\\','/'))].join('\n'));
+run(process.env.WORKSHOP_JAVA||'java',['@'+args]);

@@ -1,0 +1,19 @@
+name: URLCustomDiscs
+main: com.urlcustomdiscs.workshop.DiscWorkshop
+version: 3.0.3
+api-version: '26.3'
+description: Survival disc workshop with ResourcePackManager integration.
+authors: [Théo DAL GOBBO, Toren Clarkson]
+depend: [ResourcePackManager]
+commands:
+  customdisc:
+    description: Workshop help, private input cancellation, pack updates, and administration.
+    aliases: [discworkshop]
+    usage: /customdisc help
+permissions:
+  customdisc.use:
+    default: true
+    description: Use disc burners and custom music discs.
+  customdisc.admin:
+    default: op
+    description: Inspect the workshop and obtain test items.

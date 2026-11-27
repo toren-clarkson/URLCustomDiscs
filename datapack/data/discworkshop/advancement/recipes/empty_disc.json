@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "has_resin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:resin_clump"
+          }
+        ]
+      }
+    },
+    "has_custom_disc": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:music_disc_13",
+            "predicates": {
+              "minecraft:custom_data": {
+                "PublicBukkitValues": {
+                  "urlcustomdiscs:kind": "disc"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_resin",
+      "has_custom_disc"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "discworkshop:empty_disc"
+    ]
+  }
+}

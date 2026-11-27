@@ -1,0 +1,22 @@
+{
+  "plugin": {
+    "filename": "URLCustomDiscs-Workshop-3.0.3-paper-26.3.jar",
+    "bytes": 133071,
+    "sha256": "46b2be23cd8488e80ceddfffaa57b267c7a635b0078dd8958ed9074ff7f6f737"
+  },
+  "datapack": {
+    "filename": "DiscWorkshop-3.0.3-datapack-26.3.zip",
+    "bytes": 2789,
+    "sha256": "7c63c080d3127dddc334c9dbd8b403c3671f999798a89e9ab18e749cf08f3346"
+  },
+  "resourcepack": {
+    "filename": "DiscWorkshop-3.0.3-assets-26.3.zip",
+    "bytes": 17335,
+    "sha256": "e07ef5b84f563cb6d4901a811a51f33e8f82891cdb8dc540eb6dc1d36ab162a3"
+  },
+  "bundle": {
+    "filename": "DiscWorkshop-3.0.3-paper-26.3.zip",
+    "bytes": 151317,
+    "sha256": "0d32c91c535e177e808b3017eb2d6fe5a09e57db7828b03df8838d14c927694d"
+  }
+}

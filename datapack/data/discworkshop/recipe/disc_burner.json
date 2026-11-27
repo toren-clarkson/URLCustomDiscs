@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EJE",
+    " E "
+  ],
+  "key": {
+    "E": "minecraft:echo_shard",
+    "J": "minecraft:jukebox"
+  },
+  "result": {
+    "id": "minecraft:jukebox",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {
+        "text": "Disc Burner",
+        "color": "aqua",
+        "italic": false
+      },
+      "minecraft:item_model": "discworkshop:disc_burner",
+      "minecraft:custom_data": {
+        "PublicBukkitValues": {
+          "urlcustomdiscs:kind": "burner"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "text": "Place and right-click to open the music bench",
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+}
